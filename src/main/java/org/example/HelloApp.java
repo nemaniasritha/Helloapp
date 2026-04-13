@@ -2,22 +2,19 @@ package org.example;
 
 /**
  * HelloApp.java
- * UC3: Display "Hello" with Command-Line Argument or Default Message
+ * UC3: Display "Hello" with Command-Line Argument
+ * or Default Message
  */
 
 public class HelloApp {
 
     public static void main(String[] args) {
 
-        // Default name
-        String name = "World";
+        // Using ternary operator
+        String name = (args.length > 0) ? args[0] : "World";
 
-        // Check if argument is provided
-        if (args.length > 0) {
-            name = args[0];
-        }
-
-        // Display greeting
+        // Display output
         System.out.println("Hello, " + name + "!");
     }
+}git   }
 }
