@@ -2,19 +2,30 @@ package org.example;
 
 /**
  * HelloApp.java
- * UC3: Display "Hello" with Command-Line Argument
- * or Default Message
+ * UC5: Display "Hello" with Multiple Command-Line Arguments
+ * using Enhanced For Loop or Default Message
  */
 
 public class HelloApp {
 
     public static void main(String[] args) {
 
-        // Using ternary operator
-        String name = (args.length > 0) ? args[0] : "World";
+        // If no arguments are given
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
+        } else {
 
-        // Display output
-        System.out.println("Hello, " + name + "!");
+            StringBuilder names = new StringBuilder();
+
+            // Enhanced for loop
+            for (String name : args) {
+                if (names.length() > 0) {
+                    names.append(", ");
+                }
+                names.append(name);
+            }
+
+            System.out.println("Hello, " + names + "!");
+        }
     }
-}git   }
 }
